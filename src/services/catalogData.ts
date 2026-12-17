@@ -1,0 +1,208 @@
+import type {Product} from '../types';
+
+const IMG_ABAYA = '/src/assets/images/product_abaya_luxury_1797539238822.jpg';
+const IMG_RING = '/src/assets/images/product_gold_ring_1797539240012.jpg';
+const IMG_BRACELET = '/src/assets/images/product_bracelet_pearl_1797539239307.jpg';
+const IMG_OUD = '/src/assets/images/product_oud_perfume_1797539241713.jpg';
+const IMG_BAG = '/src/assets/images/product_leather_handbag_1797539241250.jpg';
+
+export const SIMULATOR_CATALOG: Product[] = [
+  {
+    id: 'gh-1018',
+    url: 'https://najdluxury.sa/products/abaya-sand-linen-1018',
+    name: 'عباية كتان فاخرة بتفاصيل رملية',
+    storeName: 'متجر نجد الفاخر',
+    categoryName: 'العبايات',
+    price: 389,
+    previousPrice: 460,
+    currency: 'ر.س',
+    description:
+      'عباية كتان طبيعي بارد بقصة انسيابية مريحة مع أكمام مطرزة بخيوط رملية ناعمة وأزرار أمامية متناسقة، مناسبة للاستخدام اليومي والمناسبات.',
+    images: [IMG_ABAYA, IMG_BAG, IMG_RING],
+    addedAt: '2026-12-17T12:15:00Z',
+  },
+  {
+    id: 'gh-1017',
+    url: 'https://emerald.sa/products/ring-royal-18k-1017',
+    name: 'خاتم ذهب مطفي بحجر زمرد دائري',
+    storeName: 'بوتيك الزمرد',
+    categoryName: 'الخواتم',
+    price: 1240,
+    previousPrice: null,
+    currency: 'ر.س',
+    description:
+      'خاتم أنيق بتصميم هندسي ناعم من الذهب المصقول عيار 18 مرصع بفص زمرد أخضر طبيعي بقطع دائري دقيق، مريح للارتداء اليومي.',
+    images: [IMG_RING, IMG_BRACELET],
+    addedAt: '2026-12-17T11:45:00Z',
+  },
+  {
+    id: 'gh-1016',
+    url: 'https://daralanaqah.sa/products/pearl-bracelet-1016',
+    name: 'سوار لؤلؤ طبيعي بسلسلة ذهبية ناعمة',
+    storeName: 'دار الأناقة',
+    categoryName: 'الأساور',
+    price: 295,
+    previousPrice: 350,
+    currency: 'ر.س',
+    description:
+      'سوار يدوي الصنع يجمع بين حبات اللؤلؤ العذب وسلسلة ذهبية دقيقة مع قفل قابل للتعديل ليناسب مختلف مقاسات المعصم.',
+    images: [IMG_BRACELET, IMG_RING],
+    addedAt: '2026-12-17T10:30:00Z',
+  },
+  {
+    id: 'gh-1015',
+    url: 'https://najdluxury.sa/products/abaya-new-arrival-1015',
+    name: 'عباية شتوية خفيفة بتصميم كلاسيكي حديث',
+    storeName: 'متجر نجد الفاخر',
+    categoryName: 'وصل حديثاً',
+    price: 420,
+    previousPrice: null,
+    currency: 'ر.س',
+    description:
+      'إصدار الموسم الجديد بخامة عملية لا تتجعد بسهولة مع أطراف متباينة باللون البيج الدافئ، تشمل طرحة متطابقة.',
+    images: [IMG_ABAYA, IMG_OUD],
+    addedAt: '2026-12-17T09:20:00Z',
+  },
+  {
+    id: 'gh-1014',
+    url: 'https://alasalah.sa/products/oud-nocturne-1014',
+    name: 'عطر عود الأسرار الفاخر 100 مل',
+    storeName: 'متجر الأصالة',
+    categoryName: 'وصل حديثاً',
+    price: 340,
+    previousPrice: 390,
+    currency: 'ر.س',
+    description:
+      'مزيج شرقي فاخر من دهن العود المعتق والعنبر الدافئ مع لمسة برغموت ناعمة في زجاجة داكنة بغطاء نحاسي مصقول.',
+    images: [IMG_OUD, IMG_BAG],
+    addedAt: '2026-12-17T08:10:00Z',
+  },
+  {
+    id: 'gh-1013',
+    url: 'https://daralanaqah.sa/products/cognac-crossbody-1013',
+    name: 'حقيبة جلدية أنيقة بلون جملي دافئ',
+    storeName: 'دار الأناقة',
+    categoryName: 'وصل حديثاً',
+    price: 560,
+    previousPrice: 640,
+    currency: 'ر.س',
+    description:
+      'حقيبة كروس منظمة من الجلد الطبيعي المحبب مع قفل معدني مطفي وحزام كتف قابل للتعديل، مثالية للإطلالات الرسمية واليومية.',
+    images: [IMG_BAG, IMG_ABAYA],
+    addedAt: '2026-12-16T21:40:00Z',
+  },
+  {
+    id: 'gh-1012',
+    url: 'https://najdluxury.sa/products/ring-emerald-slim-1012',
+    name: 'خاتم ذهبي رفيع بحجر أخضر',
+    storeName: 'متجر نجد الفاخر',
+    categoryName: 'الخواتم',
+    price: 780,
+    previousPrice: null,
+    currency: 'ر.س',
+    description:
+      'خاتم كلاسيكي ناعم مناسب للتنسيق المتعدد أو الارتداء المنفرد بلمعة هادئة ومظهر فاخر.',
+    images: [IMG_RING, IMG_BRACELET],
+    addedAt: '2026-12-16T19:15:00Z',
+  },
+  {
+    id: 'gh-1011',
+    url: 'https://emerald.sa/products/bracelet-emerald-link-1011',
+    name: 'سوار لؤلؤ مزدوج الطبقات مطلي ذهب',
+    storeName: 'بوتيك الزمرد',
+    categoryName: 'الأساور',
+    price: 315,
+    previousPrice: 375,
+    currency: 'ر.س',
+    description:
+      'تصميم عصري يجمع بين اللؤلؤ الأبيض اللامع وحلقات ذهبية متصلة تمنح المعصم إطلالة راقية.',
+    images: [IMG_BRACELET, IMG_RING],
+    addedAt: '2026-12-16T16:50:00Z',
+  },
+  {
+    id: 'gh-1010',
+    url: 'https://daralanaqah.sa/products/abaya-linen-minimal-1010',
+    name: 'عباية عملية بقصة مستقيمة وأطراف بيج',
+    storeName: 'دار الأناقة',
+    categoryName: 'العبايات',
+    price: 345,
+    previousPrice: null,
+    currency: 'ر.س',
+    description:
+      'عباية خفيفة الوزن بملمس قطني ناعم ومريحة للدوام والسفر مع تفاصيل أزرار طبيعية.',
+    images: [IMG_ABAYA, IMG_BAG],
+    addedAt: '2026-12-16T14:10:00Z',
+  },
+  {
+    id: 'gh-1009',
+    url: 'https://alasalah.sa/products/oud-amber-reserve-1009',
+    name: 'مخلط دهن العود والعنبر الملكي',
+    storeName: 'متجر الأصالة',
+    categoryName: 'العطور',
+    price: 490,
+    previousPrice: 550,
+    currency: 'ر.س',
+    description:
+      'تركيز عالٍ وثبات يدوم طويلاً بنفحات الأخشاب الدافئة والمسك الأبيض الفاخر.',
+    images: [IMG_OUD, IMG_RING],
+    addedAt: '2026-12-16T11:05:00Z',
+  },
+  {
+    id: 'gh-1008',
+    url: 'https://emerald.sa/products/ring-everyday-glow-1008',
+    name: 'خاتم الخط اليومي بفص زمرد صغير',
+    storeName: 'بوتيك الزمرد',
+    categoryName: 'وصل حديثاً',
+    price: 690,
+    previousPrice: 760,
+    currency: 'ر.س',
+    description:
+      'خاتم مصقول بدقة فائقة ليمنحك بريقاً هادئاً في كل وقت مع علبة تقديم فاخرة.',
+    images: [IMG_RING, IMG_OUD],
+    addedAt: '2026-12-15T20:00:00Z',
+  },
+  {
+    id: 'gh-1007',
+    url: 'https://najdluxury.sa/products/leather-bag-classic-1007',
+    name: 'حقيبة يد جلدية بحزام كتف رفيع',
+    storeName: 'متجر نجد الفاخر',
+    categoryName: 'الحقائب',
+    price: 510,
+    previousPrice: null,
+    currency: 'ر.س',
+    description:
+      'حقيبة منظمة بجيب داخلي بسحاب وبطانة قطنية ناعمة تتسع للهاتف والمحفظة والمستلزمات الأساسية.',
+    images: [IMG_BAG, IMG_ABAYA],
+    addedAt: '2026-12-15T17:30:00Z',
+  },
+  {
+    id: 'gh-1006',
+    url: 'https://daralanaqah.sa/products/bracelet-freshwater-1006',
+    name: 'سوار اللؤلؤ الكلاسيكي الناعم',
+    storeName: 'دار الأناقة',
+    categoryName: 'الأساور',
+    price: 250,
+    previousPrice: null,
+    currency: 'ر.س',
+    description:
+      'قطعة رقيقة مثالية للهدايا وتنسيق الإكسسوارات اليومية بلمسة أنثوية هادئة.',
+    images: [IMG_BRACELET, IMG_BAG],
+    addedAt: '2026-12-15T13:20:00Z',
+  },
+  {
+    id: 'gh-1005',
+    url: 'https://alasalah.sa/products/abaya-travertine-1005',
+    name: 'عباية رسمية بياقة دائرية هادئة',
+    storeName: 'متجر الأصالة',
+    categoryName: 'العبايات',
+    price: 410,
+    previousPrice: 480,
+    currency: 'ر.س',
+    description:
+      'خياطة متقنة بتفاصيل طولية رفيعة تبرز جودة القماش وتناسب اجتماعات العمل والمناسبات.',
+    images: [IMG_ABAYA, IMG_RING],
+    addedAt: '2026-12-14T18:45:00Z',
+  },
+];
+
+export const SAMPLE_IMAGE_POOL = [IMG_ABAYA, IMG_RING, IMG_BRACELET, IMG_OUD, IMG_BAG];
