@@ -1,0 +1,6 @@
+{
+  "name": "الغيث",
+  "description": "تطبيق الغيث لجلب المنتجات بدون تكرار وتجهيزها لمتجر سلة مع حفظ محلي كامل للعمل بدون إنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

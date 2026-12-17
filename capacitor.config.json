@@ -1,0 +1,9 @@
+{
+  "appId": "com.alghaith.app",
+  "appName": "الغيث",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
