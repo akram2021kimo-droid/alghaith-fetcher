@@ -1,10 +1,9 @@
-name: Build Al-Ghaith APK
+name: Build Android APK
 
 on:
-  workflow_dispatch:
   push:
-    branches:
-      - main
+    branches: [ main ]
+  workflow_dispatch:
 
 jobs:
   build:
@@ -17,24 +16,23 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: '20'
 
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
-          distribution: "temurin"
-          java-version: "17"
+          distribution: 'temurin'
+          java-version: '21'
 
       - name: Install dependencies and build web app
         run: |
-          npm install --legacy-peer-deps
+          npm install
           npm run build
 
       - name: Initialize or sync Capacitor Android
         run: |
-          npm install --legacy-peer-deps @capacitor/core @capacitor/cli @capacitor/android
           if [ ! -d "android" ]; then
-            npx cap add android "الغيث" com.alghaith.fetcher
+            npx cap add android
           fi
           npx cap sync android
 
@@ -47,5 +45,5 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: al-ghaith-debug-apk
+          name: app-debug
           path: android/app/build/outputs/apk/debug/app-debug.apk
